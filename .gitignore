@@ -1,0 +1,38 @@
+# Segredos e configuracoes locais
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+service-account*.json
+service_account*.json
+token*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Ambientes, caches e estado persistente
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.runtime/
+*.py[cod]
+*.log
+
+# IDE e metadados locais do Codex
+.idea/
+.vscode/
+.agents/
+.codex/
+
+# Dados operacionais e documentacao interna
+reports/
+docs/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
